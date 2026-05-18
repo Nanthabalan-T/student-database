@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+    <title>Student Management System</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+</head>
+
+<body class="bg-light">
+
+<div class="container mt-5">
+
+    <div class="card shadow p-4">
+
+        <h1 class="text-center mb-4 text-primary">
+            Student Management System
+        </h1>
+
+        <form method="POST" action="/add">
+
+            <div class="mb-3">
+                <label class="form-label">Student Name</label>
+                <input type="text" name="name" class="form-control" required>
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label">Department</label>
+                <input type="text" name="department" class="form-control" required>
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label">Marks</label>
+                <input type="number" name="marks" class="form-control" required>
+            </div>
+
+            <button type="submit" class="btn btn-primary w-100">
+                Add Student
+            </button>
+
+        </form>
+
+        <hr>
+
+        <div class="d-grid gap-2">
+
+            <a href="/students" class="btn btn-success">
+                View Students
+            </a>
+
+            <a href="/search" class="btn btn-warning">
+                Search Student
+            </a>
+
+            <a href="/update" class="btn btn-info">
+                Update Student
+            </a>
+
+            <a href="/reset" class="btn btn-danger">
+                Reset Database
+            </a>
+
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>
